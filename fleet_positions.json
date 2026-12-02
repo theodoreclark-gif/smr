@@ -10,13 +10,13 @@
   },
   "338924170": {
     "name": "LAWSON",
-    "location": "Boat Basin",
+    "location": "Lock Chamber",
     "source": "Manual",
     "lat": 46.47218833333333,
     "lon": -84.28922333333334,
     "sog": 0,
-    "updated": "2026-11-18T13:23:27.206Z",
-    "berth": "Boat Basin"
+    "updated": "2026-12-02T15:54:29.359Z",
+    "berth": "Lock Chamber"
   },
   "338925325": {
     "name": "DETROIT",
